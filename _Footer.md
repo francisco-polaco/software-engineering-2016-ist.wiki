@@ -1,0 +1,1 @@
+Note: «Real number of hours spent»/«Planned number of hours to spend»
